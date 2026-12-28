@@ -10,6 +10,6 @@ For Wireless prefixes please use feed_wireless.csv.
 
 Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
 
-last update of feed.csv (rfc3339): 2026-12-15T09:15:00-05:00
+last update of feed.csv (rfc3339): 2026-12-28T09:55:00-05:00
 
-last review (rfc3339): 2026-12-15T09:15:00-05:00
+last review (rfc3339): 2026-12-28T09:55:00-05:00
